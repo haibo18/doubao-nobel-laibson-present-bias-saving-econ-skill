@@ -1,0 +1,5 @@
+name = "doubao-nobel-laibson-present-bias-saving-econ-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
